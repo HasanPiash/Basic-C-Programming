@@ -2,23 +2,22 @@
 int main()
 {
     int tk;
-    scanf("%d", &tk);
-    if (tk >= 100)
-    {
-        printf("Burger khabo");
+    scanf("%d", &tk); 
+    if (tk >= 100) {
+        printf("Burger khabo"); 
     }
-    else if (tk >= 50)
-    {
+        
+    else if (tk >= 50) {
         printf("Fuchka khabo");
     }
-    else if (tk >= 20)
-    {
+        
+    else if (tk >= 20) {
         printf("Ice cream khabo");
     }
-    else
-    {
+        
+    else {
         printf("Khabo na"); 
     }
-    return 0; 
+    return 0;
 
 }
