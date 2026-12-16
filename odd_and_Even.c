@@ -10,13 +10,12 @@ void odd_even(){
         if(num%2==0)
         {
             even++; 
-        }
-        else
+        } else
         {
             odd++;
         }
     }
-    printf("%d %d\n",even,odd);
+    printf("%d %d\n",even,odd); 
 }
 
 int main(){
